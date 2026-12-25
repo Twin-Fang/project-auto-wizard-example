@@ -1,13 +1,38 @@
 {
   "metadata": {
-    "lastUpdated": "2026-10-18T06:50:40Z",
-    "currentVersion": "0.3.2",
+    "lastUpdated": "2026-12-25T13:17:58Z",
+    "currentVersion": "0.3.3",
     "projectTypes": [
       "node"
     ],
-    "totalReleases": 6
+    "totalReleases": 7
   },
   "releases": [
+    {
+      "version": "0.3.3",
+      "project_types": [
+        "node"
+      ],
+      "date": "2026-12-25",
+      "pr_number": 8,
+      "raw_summary": "### 📝 Documentation\n- version.yml names the skipped publish after a squash or rebase merge\n- version.yml says to merge the release PR with a merge commit\n\n### 🔧 Changes\n- update project-auto-wizard to 1.2.0",
+      "parsed_changes": {
+        "docs": {
+          "title": "📝 Documentation",
+          "items": [
+            "version.yml names the skipped publish after a squash or rebase merge",
+            "version.yml says to merge the release PR with a merge commit"
+          ]
+        },
+        "changes": {
+          "title": "🔧 Changes",
+          "items": [
+            "update project-auto-wizard to 1.2.0"
+          ]
+        }
+      },
+      "parse_method": "markdown"
+    },
     {
       "version": "0.3.2",
       "project_types": [
