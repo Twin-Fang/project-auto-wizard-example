@@ -41,6 +41,6 @@ Added for the try-out only (not installed by the wizard): `.devcontainer/`, `scr
 ---
 
 <!-- AUTO-VERSION-SECTION: DO NOT EDIT MANUALLY -->
-## Latest Version : v0.3.2 (2026-10-18)
+## Latest Version : v0.3.3 (2026-12-25)
 
 [View full version history](CHANGELOG.md)

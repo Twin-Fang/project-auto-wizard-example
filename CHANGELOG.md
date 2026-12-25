@@ -1,7 +1,20 @@
 # Changelog
 
-**Current version:** 0.3.2  
-**Last updated:** 2026-10-18T06:50:40Z  
+**Current version:** 0.3.3  
+**Last updated:** 2026-12-25T13:17:58Z  
+
+---
+
+## [0.3.3] - 2026-12-25
+
+**PR:** #8  
+
+**📝 Documentation**
+- version.yml names the skipped publish after a squash or rebase merge
+- version.yml says to merge the release PR with a merge commit
+
+**🔧 Changes**
+- update project-auto-wizard to 1.2.0
 
 ---
 
